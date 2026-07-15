@@ -37,7 +37,7 @@ function Login() {
     <div className="min-h-screen flex items-center justify-center p-4 bg-base-200"> {/* Added bg for contrast */}
       <div className="card w-96 bg-base-100 shadow-xl">
         <div className="card-body">
-          <h2 className="card-title justify-center text-3xl mb-6">Leetcode</h2> {/* Added mb-6 */}
+          <h2 className="card-title justify-center text-3xl mb-6">CodeJudge</h2> {/* Added mb-6 */}
 
           {error && (
             <div className="alert alert-error mb-4 py-2 px-3 text-sm flex gap-2 rounded-md bg-error/10 text-error border border-error/20">
