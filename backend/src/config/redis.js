@@ -4,8 +4,8 @@ const redisClient = createClient({
     username: 'default',
     password: process.env.REDIS_PASS,
     socket: {
-        host: 'memorable-tray-streamlined-40748.db.redis.io',
-        port: 12942,
+        host: 'seashore-lemonish-plant-32120.db.redis.io',
+        port: 15705,
         reconnectStrategy: (retries) => {
             // Stop reconnecting after 1 retry to activate fallback quickly
             if (retries >= 1) {
